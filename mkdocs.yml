@@ -1,0 +1,14 @@
+site_name: 秦源的个人简历
+site_description: 哈尔滨工业大学 软件工程 2024113155 秦源
+site_author: 秦源
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.instant
+    - navigation.top
+nav:
+  - 首页: index.md
+  - 科研经历: research.md
+  - 项目经历: projects.md
+  - 获奖情况: awards.md
